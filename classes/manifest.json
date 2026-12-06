@@ -1,0 +1,14 @@
+{
+  "frames": { "count": 24, "cols": 6, "rows": 4, "w": 640, "h": 600, "step_deg": 15, "frame0": "facing the viewer", "src": "classes/{side}_{cls}.webp" },
+  "size": [3840, 2400],
+  "format": "webp rgba (transparent background)",
+  "rendered": "2026-12-06, Unreal Engine 5.8, Ultra preset, studio key/fill/rim, 22 degree lens, one scale and ground line for all six sheets (body ~85 % of the cell height)",
+  "sheets": {
+    "dt_assault": { "outfit": "Polish gas-mask soldier (assault reward)", "primary": "hk416", "camo": "Desert Tigers desert" },
+    "dt_medic":   { "outfit": "OZK suit (medic reward)", "primary": "mp5", "camo": "Desert Tigers desert" },
+    "dt_sniper":  { "outfit": "Ghillie suit (sniper reward)", "primary": "m24", "camo": "Desert Tigers desert" },
+    "ff_assault": { "outfit": "Polish gas-mask soldier (assault reward)", "primary": "hk416", "camo": "Forest Fortress woodland" },
+    "ff_medic":   { "outfit": "OZK suit (medic reward)", "primary": "mp5", "camo": "Forest Fortress woodland" },
+    "ff_sniper":  { "outfit": "Ghillie suit (sniper reward)", "primary": "m24", "camo": "Forest Fortress woodland" }
+  }
+}
