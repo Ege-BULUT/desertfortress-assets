@@ -1,0 +1,224 @@
+{
+ "picked_by": "Ege 2026-12-07 21:13Z",
+ "loading": [
+  {
+   "file": "00.jpg",
+   "tile": 1,
+   "note": "Ashgate v2 day: 3-man squad firing, smoke",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_ashv2_02.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "01.jpg",
+   "tile": 6,
+   "note": "Novoledsk snow: rifleman, laser, mountains",
+   "source": "F:/TR_UE/build/site_refresh/picks/snow_novo_02.png",
+   "kind": "raw",
+   "why_raw": "polish turned the left forearm into a camo-patterned arm fused with the glove"
+  },
+  {
+   "file": "02.jpg",
+   "tile": 3,
+   "note": "Sahrat day: rifleman firing down the street",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_sahrat_11.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "03.jpg",
+   "tile": 18,
+   "note": "Ashgate v2 dusk: squad under streetlight",
+   "source": "F:/TR_UE/build/site_refresh/polished/night_ashv2_dusk_09.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "04.jpg",
+   "tile": 8,
+   "note": "Zafran day: rifleman, tracer, street",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_zafran_11.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "05.jpg",
+   "tile": 20,
+   "note": "Brennick: quiet street, flag",
+   "source": "F:/TR_UE/build/site_refresh/polished/scenic_brennick_07.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "06.jpg",
+   "tile": 4,
+   "note": "Ashgate v2 day: pair over a concrete barrier",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_ashv2_08.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "07.jpg",
+   "tile": 7,
+   "note": "Novoledsk night: muzzle flash, green laser",
+   "source": "F:/TR_UE/build/site_refresh/polished/night_novo_09.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "08.jpg",
+   "tile": 5,
+   "note": "Sahrat day: pair advancing, firing",
+   "source": "F:/TR_UE/build/site_refresh/picks/fight_sahrat_12.png",
+   "kind": "raw",
+   "why_raw": "polish wrote gibberish letters on the belt"
+  },
+  {
+   "file": "09.jpg",
+   "tile": 22,
+   "note": "Zafran dusk: pergola, laser",
+   "source": "F:/TR_UE/build/site_refresh/polished/scenic_zafran_dusk_13.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "10.jpg",
+   "tile": 10,
+   "note": "Ashgate v2 day: impacts, dust, enemy",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_ashv2_13.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "11.jpg",
+   "tile": 13,
+   "note": "Novoledsk snow: corner, stone house",
+   "source": "F:/TR_UE/build/site_refresh/picks/snow_novo_05.png",
+   "kind": "raw",
+   "why_raw": "polish wrote gibberish on the shop sign and removed the enemy on the left"
+  },
+  {
+   "file": "12.jpg",
+   "tile": 11,
+   "note": "Sahrat day: firing behind slabs",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_sahrat_09.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "13.jpg",
+   "tile": 21,
+   "note": "Brennick: bus stop, street",
+   "source": "F:/TR_UE/build/site_refresh/picks/scenic_brennick_15.png",
+   "kind": "raw",
+   "why_raw": "polish painted an invented figure poster on the bus stop glass"
+  },
+  {
+   "file": "14.jpg",
+   "tile": 16,
+   "note": "Sahrat night: close fight, red mist",
+   "source": "F:/TR_UE/build/site_refresh/polished/night_sahrat_11.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "15.jpg",
+   "tile": 2,
+   "note": "Zafran day: rifleman firing past stone cover",
+   "source": "F:/TR_UE/build/site_refresh/picks/fight_zafran_21.png",
+   "kind": "raw",
+   "why_raw": "polish removed the enemy behind the arch (turned into a slab) and bent the foregrip hand"
+  },
+  {
+   "file": "16.jpg",
+   "tile": 14,
+   "note": "Novoledsk night: flashlight, firefight",
+   "source": "F:/TR_UE/build/site_refresh/polished/night_novo_01.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "17.jpg",
+   "tile": 12,
+   "note": "Sahrat day: corner fire",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_sahrat_19.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "18.jpg",
+   "tile": 19,
+   "note": "Ashgate v2 dusk: smoke, laser",
+   "source": "F:/TR_UE/build/site_refresh/polished/night_ashv2_dusk_16.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "19.jpg",
+   "tile": 9,
+   "note": "Zafran day: two behind stone walls (crate mid-street)",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_zafran_17.png",
+   "kind": "polished",
+   "why_raw": null
+  }
+ ],
+ "site": {
+  "halv.webp": {
+   "tile": 1,
+   "note": "Ashgate v2 day: 3-man squad firing, smoke",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_ashv2_02.png",
+   "kind": "polished",
+   "use": "Warhead Escort mode card (760x427 display, 2x)"
+  }
+ },
+ "covers": {
+  "2026-12-01a.jpg": {
+   "tile": 8,
+   "note": "Zafran day: rifleman, tracer, street",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_zafran_11.png",
+   "kind": "polished",
+   "use": "hit-feedback update"
+  },
+  "2026-12-01b.jpg": {
+   "tile": 4,
+   "note": "Ashgate v2 day: pair over a concrete barrier",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_ashv2_08.png",
+   "kind": "polished",
+   "use": "level-rewards update"
+  }
+ },
+ "pool": [
+  {
+   "file": "tile05_fight_sahrat_12.jpg",
+   "tile": 5,
+   "note": "Sahrat day: pair advancing, firing",
+   "source": "F:/TR_UE/build/site_refresh/picks/fight_sahrat_12.png",
+   "kind": "raw",
+   "why_raw": "polish wrote gibberish letters on the belt"
+  },
+  {
+   "file": "tile06_snow_novo_02.jpg",
+   "tile": 6,
+   "note": "Novoledsk snow: rifleman, laser, mountains",
+   "source": "F:/TR_UE/build/site_refresh/picks/snow_novo_02.png",
+   "kind": "raw",
+   "why_raw": "polish turned the left forearm into a camo-patterned arm fused with the glove"
+  },
+  {
+   "file": "tile07_night_novo_09.jpg",
+   "tile": 7,
+   "note": "Novoledsk night: muzzle flash, green laser",
+   "source": "F:/TR_UE/build/site_refresh/polished/night_novo_09.png",
+   "kind": "polished",
+   "why_raw": null
+  },
+  {
+   "file": "tile09_fight_zafran_17.jpg",
+   "tile": 9,
+   "note": "Zafran day: two behind stone walls (crate mid-street)",
+   "source": "F:/TR_UE/build/site_refresh/polished/fight_zafran_17.png",
+   "kind": "polished",
+   "why_raw": null
+  }
+ ]
+}
