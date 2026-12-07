@@ -147,26 +147,26 @@
     1600,
     900
    ],
-   "total_bytes": 29899756,
+   "total_bytes": 29509062,
    "avif_backup": null,
    "loop": {
     "degrees_per_frame": 3.0,
     "seamless": true,
     "note": "frame 121 would equal frame 001; no duplicated frame",
     "seam_check": {
-     "seam_mad": 4.226,
-     "mean_step_mad": 3.512,
-     "max_step_mad": 4.615,
-     "ratio": 1.203
+     "seam_mad": 6.086,
+     "mean_step_mad": 5.404,
+     "max_step_mad": 7.012,
+     "ratio": 1.126
     }
    },
    "checks": {
-    "seam_ratio": 1.203,
+    "seam_ratio": 1.126,
     "seam_ok": true,
-    "frame001_mech_pixels": 0.4795,
-    "frame001_vs_empty_mad": 55.307,
+    "frame001_mech_pixels": 0.4986,
+    "frame001_vs_empty_mad": 58.373,
     "mech_in_frame001": true,
-    "red_pixels_max": 442,
+    "red_pixels_max": 486,
     "red_pixels_scene": 0,
     "blue_only": false
    },
@@ -369,26 +369,26 @@
     1600,
     900
    ],
-   "total_bytes": 29462072,
+   "total_bytes": 28291428,
    "avif_backup": null,
    "loop": {
     "degrees_per_frame": 3.0,
     "seamless": true,
     "note": "frame 121 would equal frame 001; no duplicated frame",
     "seam_check": {
-     "seam_mad": 6.386,
-     "mean_step_mad": 5.848,
-     "max_step_mad": 7.437,
-     "ratio": 1.092
+     "seam_mad": 8.359,
+     "mean_step_mad": 7.842,
+     "max_step_mad": 9.674,
+     "ratio": 1.066
     }
    },
    "checks": {
-    "seam_ratio": 1.092,
+    "seam_ratio": 1.066,
     "seam_ok": true,
-    "frame001_mech_pixels": 0.4621,
-    "frame001_vs_empty_mad": 52.128,
+    "frame001_mech_pixels": 0.4698,
+    "frame001_vs_empty_mad": 53.552,
     "mech_in_frame001": true,
-    "red_pixels_max": 0,
+    "red_pixels_max": 15,
     "red_pixels_scene": 0,
     "blue_only": true
    },
@@ -591,24 +591,24 @@
     1600,
     900
    ],
-   "total_bytes": 28096408,
+   "total_bytes": 27633918,
    "avif_backup": null,
    "loop": {
     "degrees_per_frame": 3.0,
     "seamless": true,
     "note": "frame 121 would equal frame 001; no duplicated frame",
     "seam_check": {
-     "seam_mad": 6.11,
-     "mean_step_mad": 5.855,
-     "max_step_mad": 7.917,
-     "ratio": 1.044
+     "seam_mad": 6.956,
+     "mean_step_mad": 6.716,
+     "max_step_mad": 8.908,
+     "ratio": 1.036
     }
    },
    "checks": {
-    "seam_ratio": 1.044,
+    "seam_ratio": 1.036,
     "seam_ok": true,
-    "frame001_mech_pixels": 0.4845,
-    "frame001_vs_empty_mad": 53.347,
+    "frame001_mech_pixels": 0.4784,
+    "frame001_vs_empty_mad": 52.512,
     "mech_in_frame001": true,
     "red_pixels_max": 0,
     "red_pixels_scene": 0,
@@ -813,24 +813,24 @@
     1600,
     900
    ],
-   "total_bytes": 28411156,
+   "total_bytes": 28163306,
    "avif_backup": null,
    "loop": {
     "degrees_per_frame": 3.0,
     "seamless": true,
     "note": "frame 121 would equal frame 001; no duplicated frame",
     "seam_check": {
-     "seam_mad": 3.387,
-     "mean_step_mad": 3.069,
-     "max_step_mad": 3.916,
-     "ratio": 1.104
+     "seam_mad": 3.939,
+     "mean_step_mad": 3.771,
+     "max_step_mad": 4.856,
+     "ratio": 1.045
     }
    },
    "checks": {
-    "seam_ratio": 1.104,
+    "seam_ratio": 1.045,
     "seam_ok": true,
-    "frame001_mech_pixels": 0.4675,
-    "frame001_vs_empty_mad": 52.892,
+    "frame001_mech_pixels": 0.4716,
+    "frame001_vs_empty_mad": 53.453,
     "mech_in_frame001": true,
     "red_pixels_max": 0,
     "red_pixels_scene": 0,
@@ -1035,26 +1035,26 @@
     1600,
     900
    ],
-   "total_bytes": 22539796,
+   "total_bytes": 23274832,
    "avif_backup": null,
    "loop": {
     "degrees_per_frame": 3.0,
     "seamless": true,
     "note": "frame 121 would equal frame 001; no duplicated frame",
     "seam_check": {
-     "seam_mad": 3.261,
-     "mean_step_mad": 2.794,
-     "max_step_mad": 3.743,
-     "ratio": 1.167
+     "seam_mad": 5.167,
+     "mean_step_mad": 4.61,
+     "max_step_mad": 6.087,
+     "ratio": 1.121
     }
    },
    "checks": {
-    "seam_ratio": 1.167,
+    "seam_ratio": 1.121,
     "seam_ok": true,
-    "frame001_mech_pixels": 0.3921,
-    "frame001_vs_empty_mad": 44.972,
+    "frame001_mech_pixels": 0.4184,
+    "frame001_vs_empty_mad": 48.48,
     "mech_in_frame001": true,
-    "red_pixels_max": 601,
+    "red_pixels_max": 751,
     "red_pixels_scene": 175,
     "blue_only": false
    },
@@ -1257,26 +1257,26 @@
     1600,
     900
    ],
-   "total_bytes": 22638672,
+   "total_bytes": 22819912,
    "avif_backup": null,
    "loop": {
     "degrees_per_frame": 3.0,
     "seamless": true,
     "note": "frame 121 would equal frame 001; no duplicated frame",
     "seam_check": {
-     "seam_mad": 5.518,
-     "mean_step_mad": 5.004,
-     "max_step_mad": 6.404,
-     "ratio": 1.103
+     "seam_mad": 7.395,
+     "mean_step_mad": 6.912,
+     "max_step_mad": 8.643,
+     "ratio": 1.07
     }
    },
    "checks": {
-    "seam_ratio": 1.103,
+    "seam_ratio": 1.07,
     "seam_ok": true,
-    "frame001_mech_pixels": 0.3874,
-    "frame001_vs_empty_mad": 43.527,
+    "frame001_mech_pixels": 0.3986,
+    "frame001_vs_empty_mad": 44.871,
     "mech_in_frame001": true,
-    "red_pixels_max": 271,
+    "red_pixels_max": 292,
     "red_pixels_scene": 175,
     "blue_only": false
    },
@@ -1479,24 +1479,24 @@
     1600,
     900
    ],
-   "total_bytes": 22463280,
+   "total_bytes": 22645574,
    "avif_backup": null,
    "loop": {
     "degrees_per_frame": 3.0,
     "seamless": true,
     "note": "frame 121 would equal frame 001; no duplicated frame",
     "seam_check": {
-     "seam_mad": 5.392,
-     "mean_step_mad": 5.027,
-     "max_step_mad": 6.886,
-     "ratio": 1.073
+     "seam_mad": 6.034,
+     "mean_step_mad": 5.841,
+     "max_step_mad": 7.853,
+     "ratio": 1.033
     }
    },
    "checks": {
-    "seam_ratio": 1.073,
+    "seam_ratio": 1.033,
     "seam_ok": true,
-    "frame001_mech_pixels": 0.4083,
-    "frame001_vs_empty_mad": 44.049,
+    "frame001_mech_pixels": 0.4136,
+    "frame001_vs_empty_mad": 44.477,
     "mech_in_frame001": true,
     "red_pixels_max": 214,
     "red_pixels_scene": 175,
@@ -1701,24 +1701,24 @@
     1600,
     900
    ],
-   "total_bytes": 21588612,
+   "total_bytes": 21933140,
    "avif_backup": null,
    "loop": {
     "degrees_per_frame": 3.0,
     "seamless": true,
     "note": "frame 121 would equal frame 001; no duplicated frame",
     "seam_check": {
-     "seam_mad": 2.765,
-     "mean_step_mad": 2.376,
-     "max_step_mad": 3.04,
-     "ratio": 1.164
+     "seam_mad": 3.248,
+     "mean_step_mad": 3.026,
+     "max_step_mad": 3.897,
+     "ratio": 1.073
     }
    },
    "checks": {
-    "seam_ratio": 1.164,
+    "seam_ratio": 1.073,
     "seam_ok": true,
-    "frame001_mech_pixels": 0.3767,
-    "frame001_vs_empty_mad": 41.579,
+    "frame001_mech_pixels": 0.3816,
+    "frame001_vs_empty_mad": 42.18,
     "mech_in_frame001": true,
     "red_pixels_max": 214,
     "red_pixels_scene": 175,
@@ -1779,7 +1779,7 @@
  },
  "stills": {
   "ff_empty.png": {
-   "bytes": 2486102,
+   "bytes": 2485296,
    "resolution": [
     1600,
     900
@@ -1791,7 +1791,7 @@
    }
   },
   "ff_empty_2560.png": {
-   "bytes": 6136346,
+   "bytes": 6140793,
    "resolution": [
     2560,
     1440
@@ -1803,7 +1803,7 @@
    }
   },
   "dt_empty.png": {
-   "bytes": 2222586,
+   "bytes": 2222198,
    "resolution": [
     1600,
     900
@@ -1815,7 +1815,7 @@
    }
   },
   "dt_empty_2560.png": {
-   "bytes": 5498684,
+   "bytes": 5498719,
    "resolution": [
     2560,
     1440
@@ -1827,7 +1827,7 @@
    }
   },
   "breaker_poster.png": {
-   "bytes": 5657362,
+   "bytes": 5695906,
    "resolution": [
     2560,
     1440
@@ -1842,11 +1842,11 @@
     "en": "Wrecker in the Desert Tigers hangar",
     "tr": "Yıkıcı, Çöl Kaplanları hangarında"
    },
-   "red_pixels": 1201,
+   "red_pixels": 1329,
    "red_note": "saturated red here is the set (the tank container corner castings in dt) and the painted stripes of the Wrecker, not a team light"
   },
   "fortress_poster.png": {
-   "bytes": 6098767,
+   "bytes": 6044845,
    "resolution": [
     2560,
     1440
@@ -1865,7 +1865,7 @@
    "red_note": "saturated red here is the set (the tank container corner castings in dt) and the painted stripes of the Wrecker, not a team light"
   },
   "courier_poster.png": {
-   "bytes": 5740284,
+   "bytes": 5763147,
    "resolution": [
     2560,
     1440
@@ -1884,7 +1884,7 @@
    "red_note": "saturated red here is the set (the tank container corner castings in dt) and the painted stripes of the Wrecker, not a team light"
   },
   "shade_poster.png": {
-   "bytes": 6110496,
+   "bytes": 6136556,
    "resolution": [
     2560,
     1440
@@ -1953,10 +1953,10 @@
    }
   }
  },
- "generated": "2026-12-07T08:32:49",
- "total_webp_bytes": 205099752,
+ "generated": "2026-12-07T18:55:37",
+ "total_webp_bytes": 204271172,
  "licenses": "LICENSES.md",
  "checks_passed": true,
  "formats_in_repo": "WebP frame sequences and PNG stills only; AVIF copies were not uploaded (size)",
- "checks_note": "2026-12-07 review: blue_only is false for breaker_dt, breaker_ff, fortress_dt only because of red paint in the set, not a red team light: the red hull stripes painted on the v5 Wrecker (breaker, both sides) and the tank container's red corner castings in the desert hangar (fortress_dt, frame 061; the mech hides them in the empty-hangar reference). Team lights are blue in every sequence; seams, frame counts and stills pass."
+ "checks_note": "2026-12-07 review: blue_only is false for breaker_dt, breaker_ff, fortress_dt only because of red paint in the set, not a red team light: the red hull stripes painted on the v5 Wrecker (breaker, both sides) and the tank container's red corner castings in the desert hangar (fortress_dt). Team lights are blue in every sequence; seams, frame counts and stills pass. Re-render 2026-12-07: a scale-1 turntable pivot (the mechs were thinned horizontally by the disc's per-mech X/Y scale in the earlier pass) and the packs seated as in TRMechSkillFX cc5c3fb2."
 }
