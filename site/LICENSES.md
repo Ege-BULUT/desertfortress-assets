@@ -8,6 +8,8 @@ images only: no mesh, texture, material or other source file of any asset is inc
 ## Files
 - `cards/escort.webp` (1520x855): the Warhead Escort mode card on the site (`desertfortress/assets/img/halv.webp`).
   Ashgate v2, a three-man squad firing through smoke. A stand-in until the game has a proper escort vehicle asset.
+  Graded 2026-12-08 with the game's own Footage picture look (LUT, barrel lens, vignette, grain) to sit with the Conquest and
+  Demolition cards.
 - `updates/2026-12-01a.jpg` (1600x900): cover of the "Hit markers, a death recap and door sounds" update. Zafran, a rifleman and a tracer.
 - `updates/2026-12-01b.jpg` (1600x900): cover of the "Every level now pays out" update. Ashgate v2, a pair over a concrete barrier.
 - `updates/pool/` (1920x1080): candidates Ege did not use yet, kept for later update covers (crop to 1600x900):

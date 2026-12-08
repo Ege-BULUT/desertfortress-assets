@@ -167,8 +167,9 @@
    "tile": 1,
    "note": "Ashgate v2 day: 3-man squad firing, smoke",
    "source": "F:/TR_UE/build/site_refresh/polished/fight_ashv2_02.png",
-   "kind": "polished",
-   "use": "Warhead Escort mode card (760x427 display, 2x)"
+   "kind": "polished+graded",
+   "use": "Warhead Escort mode card (760x427 display, 2x)",
+   "grade": "2026-12-08: the game's Footage picture look (T_LUT_Footage, 11-30 preset: barrel lens, edge fringe, vignette, grain) to match the Conquest/Demolition cards; build/site_refresh/escort_regrade/regrade_lut.py 1.0 0.07 0.8 0.9 1.12 + saturation 0.82"
   }
  },
  "covers": {
