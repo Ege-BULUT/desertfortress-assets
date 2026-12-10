@@ -37,11 +37,17 @@ Hiçbir paketin 3B modeli, dokusu, materyali ya da başka bir kaynak dosyası bu
 | Military Trench Megascans Sample | Quixel Megascans (Epic Games) | https://www.fab.com/listings/f18c343f-b771-47b0-a02a-129771fd9804 | Fab Standard License | sandbags, wooden crates, duckboards (both) |
 | Namaqualand Environment and Asset Pack | Poly Haven | https://www.fab.com/listings/295ed897-fe78-4711-a583-d9b80fde554a (also https://polyhaven.com) | Creative Commons, free (Poly Haven publishes its assets as CC0 1.0) | quiver trees and desert shrubs (dt) |
 | Unreal Engine built-in content (basic shapes, sky atmosphere) | Epic Games | Unreal Engine 5.8 | Unreal Engine EULA | turntable disc base mesh, sand dune base shapes, sky |
+| "Polish Soldier Low poly" (re-rigged, flag patches removed, team colours): the scale soldier, the site's Assault class outfit | buh | https://sketchfab.com/3d-models/polish-soldier-low-poly-edbb9f756d0f4414a6426137685cdfb2 | CC BY 4.0 | the soldier standing beside the mech (both) |
+| "HK 416 A7 (free download)" (rescaled, re-rigged) | r4m | https://sketchfab.com/3d-models/hk-416-a7-free-download-a16768f0ffa24737a4fe324a411cfbd9 | CC BY 4.0 | the soldier's rifle (both) |
+| Camouflage Texture Pack (desert and woodland patterns) | SnowyCocoon | Fab | CC BY 4.0 | the soldier's camouflage (both) |
 
-Credit line (CC / attribution, given even where not required):
+Credit lines (CC BY 4.0, and attribution given even where not required):
+- This work is based on "Polish Soldier Low poly" (https://sketchfab.com/3d-models/polish-soldier-low-poly-edbb9f756d0f4414a6426137685cdfb2) by buh, licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).
+- This work is based on "HK 416 A7 (free download)" (https://sketchfab.com/3d-models/hk-416-a7-free-download-a16768f0ffa24737a4fe324a411cfbd9) by r4m, licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).
+- Camouflage Texture Pack by SnowyCocoon, licensed under CC-BY-4.0.
 - "Namaqualand Environment and Asset Pack" by Poly Haven (polyhaven.com), via Fab.
 
-No CC BY item other than the line above appears in these renders. No web game texture or material is used.
+The scale soldier (since 2026-12-10) is the site's Assault class soldier (see the class sheets' LICENSES.md). No other CC BY item appears in these renders. No web game texture or material is used.
 
 ### Fab Standard License: what it allows here
 - The Fab licence summary (https://www.fab.com/eula, read 2026-11-25) says a licensee may "use the assets commercially or privately",
@@ -72,6 +78,8 @@ Yukarıdaki tablodaki paketler (yazar, kaynak, lisans ve görünen öğeler ayn�
 - Namaqualand Environment and Asset Pack (Poly Haven), Creative Commons, ücretsiz (Poly Haven varlıkları CC0 1.0): çöl ağaçları ve çalılar.
   Atıf satırı: "Namaqualand Environment and Asset Pack", Poly Haven (polyhaven.com), Fab üzerinden.
 - Unreal Engine yerleşik içeriği (temel şekiller, gökyüzü atmosferi), Epic Games, Unreal Engine EULA.
+- Mechin yanında duran ölçek askeri (sitenin Hücum sınıfı askeri), CC BY 4.0: "Polish Soldier Low poly" (buh), "HK 416 A7 (free download)" (r4m),
+  Camouflage Texture Pack (SnowyCocoon). Atıf satırları yukarıdaki İngilizce bölümdedir.
 
 ### Fab Standart Lisansı burada neye izin veriyor
 - Fab lisans özeti (https://www.fab.com/eula, 25.11.2026'da okundu): varlıklar ticari ya da özel olarak kullanılabilir,
