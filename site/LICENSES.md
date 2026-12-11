@@ -12,7 +12,7 @@ images only: no mesh, texture, material or other source file of any asset is inc
   Demolition cards.
 - `updates/2026-12-01a.jpg` (1600x900): cover of the "Hit markers, a death recap and door sounds" update. Zafran, a rifleman and a tracer.
 - `updates/2026-12-01b.jpg` (1600x900): cover of the "Every level now pays out" update. Ashgate v2, a pair over a concrete barrier.
-- `updates/pool/` (1920x1080): candidates Ege did not use yet, kept for later update covers (crop to 1600x900):
+- `updates/pool/` (1920x1080): candidates not used yet, kept for later update covers (crop to 1600x900):
   - `tile05_fight_sahrat_12.jpg`: Sahrat day, a pair advancing and firing (raw)
   - `tile06_snow_novo_02.jpg`: Novoledsk snow, rifleman with a laser, mountains (raw)
   - `tile07_night_novo_09.jpg`: Novoledsk night, muzzle flash and a green laser (polished)

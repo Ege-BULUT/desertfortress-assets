@@ -2,7 +2,7 @@
  "generated": "2026-11-25",
  "source": {
   "ue": "Desert Fortress UE 5.8 project, origin/main bb11cac: DT_Weapons, DT_Optics, DT_Muzzles, DT_Magazines, DA_CombatTuning, DA_MovementTuning, UTRArmory::ComputeMods/ComputeStats",
-  "dps": "formulas of F:/TR_UE/assets/dps/DPS.md (burst = dmg x pellets / (60/RPM); sustained = mag x dmg x pellets / ((mag - 1) x 60/RPM + reload))",
+  "dps": "the game's DPS formulas (burst = dmg x pellets / (60/RPM); sustained = mag x dmg x pellets / ((mag - 1) x 60/RPM + reload))",
   "weapon_xp": "NOT on origin/main yet: xp_unlock_level is null everywhere. xp_unlock_level_planned = the weaponxp branch (44667c6, build_weapon_xp.py UNLOCKS, Any / Sniper groups; a gun that cannot take an item gets the next one it takes). Levels may still change."
  },
  "soldier_hp": 100.0,
